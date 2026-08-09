@@ -1,0 +1,12 @@
+# Gradle
+.gradle/
+build/
+
+# Maven
+target/
+
+# Ant
+ant-build/
+
+# macOS
+.DS_Store
